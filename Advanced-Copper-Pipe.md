@@ -31,7 +31,7 @@ Advanced Copper Pipes have a hardness of 0.25. They can be mined quickly by hand
 
 Advanced Copper Pipes can connect to any other item pipe, and will also attach to containers. When attached to a container, an arrow will appear on the side facing the container. When powered by a redstone signal, the copper pipe will pull a stack of items out of the container every 8 game ticks (0.4 seconds).
 
-Right-clicking the Advanced Copper Pipe will open a filtering screen. When empty, the filter will allow the pipe to extract any item. When items are placed in the filter, the pipe will only be able to extract matching items. The "Match Components" checkbox can be used to determine whether the pipe will care about item components, such as enchantments, damage values, custom names, and so on. The filter can be set using items from the inventory, or items can be dragged in from the JEI item menu if JEI is installed.
+Right-clicking the Advanced Copper Pipe will open a filtering screen. When empty, the filter will allow the pipe to extract any item. When items are placed in the filter, the pipe will only be able to extract matching items. The "Match Components" checkbox can be used to determine whether the pipe will care about item components, such as enchantments, damage values, custom names, and so on. The filter can be set using items from the inventory, or items can be dragged in from the JEI item menu if JEI is installed. A [[Tag Label]] or [[Mod Label]] can also be used in the filter.
 
 When an Advanced Copper Pipe is attached to more than one container, it can be shift-right-clicked to change which container it will pull from.
 
