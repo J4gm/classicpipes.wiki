@@ -53,19 +53,19 @@ Block entity data
 ├ Byte "cooldown"
 ├ List "items"
 │ └ Objects
-│   ├ Object "item" (item stack object)
+│   ├ Object "item" (item stack)
 │   ├ Short "speed"
 │   ├ Short "progress"
 │   ├ Byte "from_direction"
 │   ├ Byte "target_direction"
 │   ├ Boolean "ejecting"
 │   └ Short "age"
-├ Object "north_pos" (block position object)
-├ Object "east_pos" (block position object)
-├ Object "south_pos" (block position object)
-├ Object "west_pos" (block position object)
-├ Object "up_pos" (block position object)
-├ Object "down_pos" (block position object)
+├ Object "north_pos" (block position)
+├ Object "east_pos" (block position)
+├ Object "south_pos" (block position)
+├ Object "west_pos" (block position)
+├ Object "up_pos" (block position)
+├ Object "down_pos" (block position)
 ├ Integer "north_distance"
 ├ Integer "east_distance"
 ├ Integer "south_distance"
