@@ -25,7 +25,7 @@ When a Copper Pipe is attached to more than one container, it can be right-click
 
 At junctions and dead ends, Copper Pipes behave identically to [[Wooden Pipes|Wooden Pipe]].
 
-Copper Pipes will not attach to other Copper Pipes, to make it easier to build one-block-wide tileable systems.
+Copper Pipes will not attach to other Copper Pipes (including Advanced Copper Pipes), to make it easier to build one-block-wide tileable systems.
 
 The [[Advanced Copper Pipe]] is a more expensive version of this pipe, capable of extracting whole stacks at a time alongside other functions.
 
