@@ -7,7 +7,7 @@ Welcome to **Classic Pipes**! This is an item and fluid transport mod inspired b
 * [[Advanced Copper Pipe]]
 * [[Iron Pipe]]
 * [[Brick Pipe]]
-* [[Gold Pipe]]
+* [[Golden Pipe]]
 * [[Bone Pipe]]
 * [[Lapis Pipe]]
 * [[Diamond Pipe]]
