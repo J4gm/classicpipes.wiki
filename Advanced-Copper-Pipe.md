@@ -62,7 +62,7 @@ Block entity data:
 Block entity data
 │ List "filter"
 │ └ Objects (item stack with slot)
-│ Boolean "match_components"
+├ Boolean "match_components"
 ├ Byte "cooldown"
 ├ List "items"
 │ └ Objects
