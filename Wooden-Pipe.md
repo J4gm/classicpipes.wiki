@@ -5,7 +5,14 @@
 The recipe for Wooden Pipes is:
 
 ```
-Planks | Glass | Planks -> Wooden Pipe x8
+   │   │
+───┼───┼───
+ P │ G │ P  -> Wooden Pipe x8
+───┼───┼───
+   │   │
+
+P = Planks
+G = Glass
 ```
 
 The planks can be any vanilla wood type.
