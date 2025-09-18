@@ -21,7 +21,7 @@ Wooden Pipes can be insta-mined by hand.
 
 ## Usage
 
-Wooden Pipes will attach to other item pipes. They won't connect to other types of Wooden Pipe. For example, an Oak Pipe won't connect to a Spruce Pipe. This allows multiple Wooden Pipes to be run in parallel. Wooden Pipes can be used to connect together [[Networked Pipes|Introduction to Networked Pipes]], as long as there is not a junction or break between the two Networked Pipes.
+Wooden Pipes will attach to other item pipes and to containers. They won't connect to other types of Wooden Pipe. For example, an Oak Pipe won't connect to a Spruce Pipe. This allows multiple Wooden Pipes to be run in parallel. Wooden Pipes can be used to connect together [[Networked Pipes|Introduction to Networked Pipes]], as long as there is not a junction or break between the two Networked Pipes.
 
 Items can be passed into a Wooden Pipe from another pipe, such as a [[Copper Pipe]]. They can also be passed in by Hoppers, Droppers, and any modded block capable of pushing items to an adjacent inventory. Wooden Pipes can pass items into other pipes, or into any inventory they are attached to.
 
