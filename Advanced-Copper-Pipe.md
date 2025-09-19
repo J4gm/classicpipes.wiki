@@ -39,11 +39,21 @@ At junctions and dead ends, Advanced Copper Pipes behave identically to [[Wooden
 
 Advanced Copper Pipes will not attach to other Advanced Copper Pipes (or regular Copper Pipes), to make it easier to build one-block-wide tileable systems.
 
-## Data for nerds
+## Technical Information
+
+Added in 0.0.7-alpha.
 
 Block ID:
 
 * classicpipes:advanced_copper_pipe
+
+Item tags:
+
+* #classicpipes:pipes/item
+
+Block tags:
+
+* #minecraft:mineable/pickaxe
 
 Block state properties:
 
