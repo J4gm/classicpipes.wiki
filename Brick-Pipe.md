@@ -1,4 +1,4 @@
-**Brick Pipes** are identical to [[Wooden Pipes|Wooden Pipe]] except for the fact that they will never attach to containers.
+**Brick Pipes** are a kind of [[Item Pipe|Introduction to Item Pipes]] identical to [[Wooden Pipes|Wooden Pipe]] except for the fact that they will never attach to containers.
 
 ## Obtaining
 
@@ -23,9 +23,19 @@ Brick Pipes will only attach to other item pipes; they will never attach to cont
 
 ## Data for nerds
 
+Added in 0.0.1-alpha.
+
 Block ID:
 
 * classicpipes:brick_pipe
+
+Item tags:
+
+* #classicpipes:pipes/item
+
+Block tags:
+
+* #minecraft:mineable/pickaxe
 
 Block state properties:
 
