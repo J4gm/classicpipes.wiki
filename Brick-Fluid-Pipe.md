@@ -21,7 +21,7 @@ H = Honeycomb
 ───┼───┼───
  P │ P │ P
 
-P = Copper Pipe
+P = Brick Pipe
 H = Honeycomb
 ```
 
