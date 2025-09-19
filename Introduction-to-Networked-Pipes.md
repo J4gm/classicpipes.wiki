@@ -22,7 +22,7 @@ Requests will expire after 20 minutes if the network fails to fulfil them.
 
 The filter in a [[Networked Routing Pipe]] can be set to determine which items should be routed there. When an item matching the filter arrives, the Routing Pipe will pass it down any unlinked direction, such as into an adjacent chest.
 
-[[Networked Matching Pipes]] can also be used to sort items. Instead of having an internal filter, Matching Pipes will treat the contents of an adjacent container as its filter. This means that if a chest adjacent to a Matching Pipe contains Diamonds, then Diamonds will be sent to that chest. [[Networked Storage Pipes]] have the same behaviour for item sorting.
+[[Networked Matching Pipes|Networked Matching Pipe]] can also be used to sort items. Instead of having an internal filter, Matching Pipes will treat the contents of an adjacent container as its filter. This means that if a chest adjacent to a Matching Pipe contains Diamonds, then Diamonds will be sent to that chest. [[Networked Storage Pipes|Networked Storage Pipe]] have the same behaviour for item sorting.
 
 ### Auto-crafting
 
