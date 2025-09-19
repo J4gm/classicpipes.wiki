@@ -1,4 +1,4 @@
-**Iron Pipes** are a kind of item transport pipe for routing items in a single direction at junctions.
+**Iron Pipes** are a kind of [[Item Pipe|Introduction to Item Pipes]] for routing items in a single direction at junctions.
 
 ## Obtaining
 
@@ -23,11 +23,19 @@ Iron Pipes can connect to any other item pipe, and will also attach to container
 
 Iron Pipes cannot be used to connect [[Networked Pipes|Introduction to Networked Pipes]].
 
-## Data for nerds
+## Technical Information
 
 Block ID:
 
 * classicpipes:iron_pipe
+
+Item tags:
+
+* #classicpipes:pipes/item
+
+Block tags:
+
+* #minecraft:mineable/pickaxe
 
 Block state properties:
 
