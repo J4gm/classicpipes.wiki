@@ -60,7 +60,6 @@ Block entity data:
 
 ```
 Block entity data
-├ Byte "cooldown"
 ├ List "fluid_packets"
 │ └ Objects
 │   ├ Integer "amount"
