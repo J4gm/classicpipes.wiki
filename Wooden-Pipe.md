@@ -1,4 +1,4 @@
-**Wooden Pipes** are the most basic kind of item transport pipe. They are available in all twelve vanilla wood types.
+**Wooden Pipes** are the most basic kind of [[Item Pipe|Introduction to Item Pipes]]. They are available in all twelve vanilla wood types.
 
 ## Obtaining
 
