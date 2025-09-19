@@ -1,4 +1,4 @@
-**Golden Pipes** can be used to accelerate items to faster speeds than other pipes.
+**Golden Pipes** can be used to accelerate items to faster speeds than other [[Item Pipes|Introduction to Item Pipes]].
 
 ## Obtaining
 
@@ -25,11 +25,19 @@ Golden Pipes are similar in function to powered rails, though they do not requir
 
 Otherwise, Golden Pipes are identical to Wooden Pipes in functionality. Items ejected at a dead end will maintain their velocity.
 
-## Data for nerds
+## Technical Information
 
 Block ID:
 
 * classicpipes:golden_pipe
+
+Item tags:
+
+* #classicpipes:pipes/item
+
+Block tags:
+
+* #minecraft:mineable/pickaxe
 
 Block state properties:
 
