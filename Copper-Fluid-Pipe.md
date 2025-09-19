@@ -15,13 +15,13 @@ C = Copper Ingot
 G = Glass
 H = Honeycomb
 
- I │ I │ I
+ P │ P │ P
 ───┼───┼───
- I │ H │ I  -> Copper Fluid Pipe x8
+ P │ H │ P  -> Copper Fluid Pipe x8
 ───┼───┼───
- I │ I │ I
+ P │ P │ P
 
-I = Copper Pipe
+P = Copper Pipe
 H = Honeycomb
 ```
 
