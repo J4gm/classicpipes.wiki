@@ -2,36 +2,46 @@
 
 ## Obtaining
 
-The recipe for Brick Pipes is:
+There are two recipes for Brick Fluid Pipes:
 
 ```
    │   │
 ───┼───┼───
- B │ G │ B  -> Brick Pipe x8
+ B │ G │ B  -> Brick Fluid Pipe x8
 ───┼───┼───
-   │   │
+   │ H │
 
 B = Bricks (block)
 G = Glass
+H = Honeycomb
+
+ P │ P │ P
+───┼───┼───
+ P │ H │ P  -> Brick Fluid Pipe x8
+───┼───┼───
+ P │ P │ P
+
+P = Brick Pipe
+H = Honeycomb
 ```
 
-Brick Pipes have a hardness of 0.25. They can be mined quickly by hand, but are faster to mine with a pickaxe.
+Brick Fluid Pipes have a hardness of 0.25. They can be mined quickly by hand, but are faster to mine with a pickaxe.
 
 ## Usage
 
-Brick Pipes will only attach to other item pipes; they will never attach to containers. This is useful as it allows pipes to be run through tight gaps without forming unwanted connections. Otherwise, Brick Pipes are functionally identical to Wooden Pipes.
+Brick Fluid Pipes will only attach to other Fluid Pipes; they will never attach to tanks. This is useful as it allows pipes to be run through tight gaps without forming unwanted connections. Otherwise, Brick Fluid Pipes are functionally identical to Wooden Fluid Pipes.
 
 ## Data for nerds
 
-Added in 0.0.1-alpha.
+Added in 0.0.7-alpha.
 
 Block ID:
 
-* classicpipes:brick_pipe
+* classicpipes:brick_fluid_pipe
 
 Item tags:
 
-* #classicpipes:pipes/item
+* #classicpipes:pipes/fluid
 
 Block tags:
 
@@ -50,26 +60,13 @@ Block entity data:
 
 ```
 Block entity data
-├ Byte "next_direction"
-├ List "items"
+├ List "fluid_packets"
 │ └ Objects
-│   ├ Object "item" (item stack)
+│   ├ Integer "amount"
 │   ├ Short "speed"
 │   ├ Short "progress"
 │   ├ Byte "from_direction"
 │   ├ Byte "target_direction"
-│   ├ Boolean "ejecting"
 │   └ Short "age"
-├ Object "north_pos" (block position)
-├ Object "east_pos" (block position)
-├ Object "south_pos" (block position)
-├ Object "west_pos" (block position)
-├ Object "up_pos" (block position)
-├ Object "down_pos" (block position)
-├ Integer "north_distance"
-├ Integer "east_distance"
-├ Integer "south_distance"
-├ Integer "west_distance"
-├ Integer "up_distance"
-└ Integer "down_distance"
+└ Object "fluid" (fluid)
 ```
