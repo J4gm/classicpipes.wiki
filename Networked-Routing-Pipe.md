@@ -23,7 +23,7 @@ Like all Networked Pipes, Routing Pipes can be placed at the junctions of a netw
 
 When right-clicked, a GUI will be displayed, allowing the player to configure the pipe and its filter. Checking the "Default Route" option will cause items to be routed here whenever they have nowhere else to go. Ideally, every pipe network should contain at least one default route.
 
-Items placed in the filter will be routed to this pipe whenever they are encountered elsewhere in the network. Requests for items take priority over this sorting behaviour. The "Match Components" checkbox can be used to configure whether the filter will match items with mismatched components, such as enchantments, damage values, custom names, and so on. The filter can be configured using items from the player's inventory, or by dragging items from the JEI item list if JEI is installed.
+Items placed in the filter will be routed to this pipe whenever they are encountered elsewhere in the network. Requests for items take priority over this sorting behaviour. The "Match Components" checkbox can be used to configure whether the filter will match items with mismatched components, such as enchantments, damage values, custom names, and so on. [[Tag Labels|Tag Label]] and [[Mod Labels|Mod Label]] can be used in the filter. The filter can be configured using items from the player's inventory, or by dragging items from the JEI item list if JEI is installed.
 
 When an item that was routed to this pipe arrives, it will be routed to an unlinked side; for example, an adjacent chest. If there are multiple unlinked sides, the pipe will choose between them randomly. If there are no unlinked sides, the item will be ejected into the world.
 
