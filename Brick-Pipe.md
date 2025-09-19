@@ -50,6 +50,7 @@ Block entity data:
 
 ```
 Block entity data
+├ Byte "next_direction"
 ├ List "items"
 │ └ Objects
 │   ├ Object "item" (item stack)
