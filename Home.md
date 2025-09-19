@@ -2,6 +2,7 @@ Welcome to **Classic Pipes**! This is an item and fluid transport mod inspired b
 
 ### Basic item pipes
 
+* [[Introduction to Item Pipes]]
 * [[Wooden Pipe]]
 * [[Copper Pipe]]
 * [[Advanced Copper Pipe]]
@@ -27,6 +28,7 @@ Welcome to **Classic Pipes**! This is an item and fluid transport mod inspired b
 
 ### Fluid pipes
 
+* [[Introduction to Fluid Pipes]]
 * [[Wooden Fluid Pipe]]
 * [[Copper Fluid Pipe]]
 * [[Advanced Copper Fluid Pipe]]
