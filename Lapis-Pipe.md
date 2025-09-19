@@ -58,6 +58,7 @@ Block entity data:
 ```
 Block entity data
 ├ Byte "entry_direction"
+├ Byte "next_direction"
 ├ List "items"
 │ └ Objects
 │   ├ Object "item" (item stack)
