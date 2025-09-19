@@ -8,6 +8,8 @@ Fluid Pipes can be crafted by combining the recipe for their equivalent Item Pip
 
 Fluid Pipes are capable of passing fluids to any other connected Fluid Pipe. All Fluid Pipes (except for [[Brick Fluid Pipes|Brick Fluid Pipe]]) can also interact with fluid containers like tanks. When a fluid travelling through a pipe reaches a container, the pipe will try to place the fluid into the container. Fluids can also be pushed into any kind of Fluid Pipe by containers which auto-output their contents.
 
+Different fluids have different speeds in a pipe; water flows faster than lava.
+
 Unlike Item Pipes, dead ends will not cause fluids to be ejected into the world. Instead, the fluid will flow back the way it came. At junctions, fluid is split evenly between all directions. Also unlike Item Pipes, Fluid Pipes have a maximum capacity of 1000 millibuckets, or 81,000 Fabric droplets, and they can only hold one type of fluid at a time. Fluid Pipes will not accept any more fluid when at capacity.
 
 Fluids can only persist in a pipe for up to 20 minutes. This is to reduce server lag in the event that a player accidentally introduces a loop in their pipe system.
