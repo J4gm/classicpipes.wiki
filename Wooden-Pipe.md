@@ -27,9 +27,9 @@ Items can be passed into a Wooden Pipe from another pipe, such as a [[Copper Pip
 
 At junctions, Wooden Pipes will distribute items in a round-robin pattern; each output direction will receive an equal number of items. At dead ends, Wooden Pipes will dump items onto the ground.
 
-Items in a pipe will despawn after 20 minutes if they have not exited the pipe system.
+## Technical Information
 
-## Data for nerds
+Added in 0.0.1-alpha.
 
 Block IDs:
 
@@ -45,6 +45,10 @@ Block IDs:
 * classicpipes:mangrove_pipe
 * classicpipes:pale_oak_pipe
 * classicpipes:bamboo_pipe
+
+Item tags:
+
+* #classicpipes:pipes/item
 
 Block state properties:
 
