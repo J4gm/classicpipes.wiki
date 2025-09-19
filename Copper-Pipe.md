@@ -1,4 +1,4 @@
-**Copper Pipes** are a kind of item transport pipe for extracting items from containers.
+**Copper Pipes** are a kind of [[Item Pipe|Introduction to Item Pipes]] for extracting items from containers.
 
 ## Obtaining
 
@@ -29,11 +29,21 @@ Copper Pipes will not attach to other Copper Pipes (including Advanced Copper Pi
 
 The [[Advanced Copper Pipe]] is a more expensive version of this pipe, capable of extracting whole stacks at a time alongside other functions.
 
-## Data for nerds
+## Technical Information
+
+Added in 0.0.1-alpha.
 
 Block ID:
 
 * classicpipes:copper_pipe
+
+Item tags:
+
+* #classicpipes:pipes/item
+
+Block tags:
+
+* #minecraft:mineable/pickaxe
 
 Block state properties:
 
