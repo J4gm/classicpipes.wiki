@@ -10,7 +10,7 @@ Since the Mod Label is not used up when placed in a filter, you technically only
 
 The mod of a Mod Label can be set by right-clicking the Mod Label while holding another item in the off-hand (shield slot). This will set the Mod Label to match that item's mod.
 
-Mod Labels can be used in most item filters. A Mod Label will match any item that belongs to the set mod. They work in Diamond Pipes, [[Advanced Copper Pipes|Advanced Copper Pipe]], [[Routing Pipes|Networked Routing Pipe]], and [[Provider Pipes|Networked Provider Pipe]].
+Mod Labels can be used in most item filters. A Mod Label will match any item that belongs to the set mod. They work in [[Diamond Pipes|Diamond Pipe]], [[Advanced Copper Pipes|Advanced Copper Pipe]], [[Routing Pipes|Networked Routing Pipe]], and [[Provider Pipes|Networked Provider Pipe]].
 
 Mod Labels can be used to craft [[Tag Labels|Tag Label]].
 
