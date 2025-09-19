@@ -74,6 +74,7 @@ Block entity data
 │ └ Objects (item stack with slot)
 ├ Boolean "match_components"
 ├ Byte "cooldown"
+├ Byte "next_direction"
 ├ List "items"
 │ └ Objects
 │   ├ Object "item" (item stack)
