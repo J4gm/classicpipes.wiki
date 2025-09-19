@@ -21,7 +21,7 @@ Brick Pipes have a hardness of 0.25. They can be mined quickly by hand, but are 
 
 Brick Pipes will only attach to other item pipes; they will never attach to containers. This is useful as it allows pipes to be run through tight gaps without forming unwanted connections. Otherwise, Brick Pipes are functionally identical to Wooden Pipes.
 
-## Data for nerds
+## Technical Information
 
 Added in 0.0.1-alpha.
 
