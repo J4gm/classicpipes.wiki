@@ -13,7 +13,7 @@ There are two crafting recipes for Storage Pipes:
 
 Q = Quartz Block
 T = Tinted Glass
-C = Chest
+C = Copper Chest (regular Chest before 1.21.9)
 
  P │ P │ P
 ───┼───┼───
@@ -22,7 +22,7 @@ C = Chest
  P │ P │ P
 
 P = Any Networked Pipe
-C = Chest
+C = Copper Chest (regular Chest before 1.21.9)
 ```
 
 Storage Pipes have a hardness of 0.25. They can be mined quickly by hand, but are faster to mine with a pickaxe.
