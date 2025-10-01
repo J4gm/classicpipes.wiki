@@ -2,7 +2,7 @@
 
 ## Obtaining
 
-There are two crafting recipes for Provider Pipes:
+There are three crafting recipes for Provider Pipes:
 
 ```
    │   │
@@ -23,6 +23,15 @@ C = Copper Ingot
 
 P = Any Networked Pipe
 C = Copper Ingot
+
+   │   │ 
+───┼───┼───
+ c │ P │ c  -> Networked Provider Pipe x8
+───┼───┼───
+   │   │  
+
+c = Copper Nugget
+P = Any Networked Pipe
 ```
 
 Provider Pipes have a hardness of 0.25. They can be mined quickly by hand, but are faster to mine with a pickaxe.
