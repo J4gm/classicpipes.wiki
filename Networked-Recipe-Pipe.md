@@ -39,6 +39,8 @@ On its own, the Recipe Pipe cannot craft anything. It must be attached to a mach
 
 If a Recipe Pipe needs to send different ingredients to different locations (e.g. sending fuel to the side of a furnace and the actual ingredient to the top of a furnace) then the direction of each ingredient can be configured in the GUI. Ingredients can be sent in any direction not linked to the network. The player can also configure the direction from which the Recipe Pipe should expect the result. If there is a container in that direction, then the Recipe Pipe will attempt to extract the result from that container.
 
+For versions of Classic Pipes available for Minecraft 1.20.1, before the Crafter was added to the game, you will need to use an auto-crafting system from another mod if you want to use the Recipe Pipe for crafting.
+
 ## Technical Information
 
 Added in 0.0.1-alpha.
