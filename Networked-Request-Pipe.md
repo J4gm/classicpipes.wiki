@@ -46,7 +46,7 @@ Left-clicking an item in the menu allows the player to choose the amount of that
 
 When a requested item reaches the Request Pipe, it will be sent down an unlinked side, for example into an adjacent chest. If the pipe has no unlinked sides, the requested item will be ejected into the world.
 
-A [[Pipe Slicer]] can be used on any Networked Pipe to bring up the Request Pipe GUI, even if that Networked Pipe is not a Request Pipe.
+A Request Pipe can be used to craft a [[Pipe Slicer]]. A Pipe Slicer can be used on any Networked Pipe to bring up the Request Pipe GUI, even if that Networked Pipe is not a Request Pipe.
 
 ## Technical Information
 
