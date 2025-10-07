@@ -36,6 +36,8 @@ Items can be dragged into the filters from the JEI item list if JEI is installed
 
 Diamond Pipes cannot eject items from unconnected sides. They also cannot be used to connect [[Networked Pipes|Introduction to Networked Pipes]] together.
 
+Diamond Pipes can be used to craft Tag Labels.
+
 ## Technical Information
 
 Added in 0.0.1-alpha.
