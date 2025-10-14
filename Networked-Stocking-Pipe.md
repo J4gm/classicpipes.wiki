@@ -33,7 +33,7 @@ Like all Networked Pipes, Stocking Pipes can be placed at the junctions of a net
 
 When placed next to a container, an arrow will appear indicating that the Stocking Pipe can access the container. When right-clicked, a GUI will be displayed, allowing the player to configure the pipe and set the items to keep stocked. 
 
-The amount of each item to keep stocked can be increased by right-clicking the item, and decreased by left-clicking. The "Match Components" checkbox can be used to configure whether the pipe will stock items with mismatched components, such as enchantments, damage values, custom names, and so on. [[Tag Labels|Tag Label]] and [[Mod Labels|Mod Label]] can be used in the filter. The filter can be configured using items from the player's inventory, or by dragging items from the JEI item list if JEI is installed.
+The amount of each item to keep stocked can be increased by right-clicking the item, and decreased by left-clicking. The "Match Components" checkbox can be used to configure whether the pipe will stock items with mismatched components, such as enchantments, damage values, custom names, and so on. The filter can be configured using items from the player's inventory, or by dragging items from the JEI item list if JEI is installed.
 
 The "Active Stocking" option controls whether the Stocking Pipe will actively request items from the network. In active mode, the pipe can request items, including by making use of [[Recipe Pipes|Networked Recipe Pipe]] to auto-craft missing items. In passive mode, the Stocking Pipe will only stock its container when the correct items happen to pass through the network.
 
