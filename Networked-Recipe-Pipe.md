@@ -39,6 +39,8 @@ On its own, the Recipe Pipe cannot craft anything. It must be attached to a mach
 
 If a Recipe Pipe needs to send different ingredients to different locations (e.g. sending fuel to the side of a furnace and the actual ingredient to the top of a furnace) then the direction of each ingredient can be configured in the GUI. Ingredients can be sent in any direction not linked to the network. The player can also configure the direction from which the Recipe Pipe should expect the result. If there is a container in that direction, then the Recipe Pipe will attempt to extract the result from that container.
 
+The "One at a time" option in the Recipe Pipe GUI controls whether the pipe will send ingredients as soon as it receives them, or if it will wait for the previous set of ingredients to be converted into the result. For a general purpose crafting system using vanilla Crafters, it is recommended to leave this option enabled in all your Recipe Pipes. Disabling it is risky; for example, if you disable the option in a pipe attached to a Crafter and then send more than a stack of ingredients, some of the ingredients won't be accepted by the Crafter and the network will get stuck waiting for the results until the request times out. But for situations where you are confident your machines or processing systems won't be overwhelmed by a large request, disabling this option will significantly speed up crafting.
+
 For versions of Classic Pipes available for Minecraft 1.20.1, before the Crafter was added to the game, you will need to use an auto-crafting system from another mod if you want to use the Recipe Pipe for crafting.
 
 ## Technical Information
