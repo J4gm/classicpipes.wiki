@@ -20,6 +20,10 @@ Items can only persist in a pipe for up to 20 minutes. This is longer than the 5
 
 Item Pipes are block entities, but most are only ticked when they are actively carrying items.
 
+## Advancements
+
+Obtaining an Item Pipe awards the [["The Pipes are Calling"|Advancements]] advancement.
+
 ## List
 
 * [[Wooden Pipe]]
