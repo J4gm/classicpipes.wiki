@@ -21,6 +21,8 @@ Iron Pipes have a hardness of 0.25. They can be mined quickly by hand, but are f
 
 Iron Pipes can connect to any other item pipe, and will also attach to containers. An arrow will appear on one side of the pipe. This indicates the direction that items entering this pipe will be sent. The direction can be changed by right-clicking the pipe. When a redstone signal is applied, the direction will change to the opposite direction, similar to a rail junction.
 
+Redstone Comparators attached to an Iron Pipe will output a signal strength equivalent to the number of stacks currently traversing the pipe.
+
 Iron Pipes cannot be used to connect [[Networked Pipes|Introduction to Networked Pipes]].
 
 ## Technical Information
