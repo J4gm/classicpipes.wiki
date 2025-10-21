@@ -43,3 +43,4 @@ Welcome to **Classic Pipes**! This is an item and fluid transport mod inspired b
 * [[Pipe Slicer]]
 * [[Tag Label]]
 * [[Mod Label]]
+* [[Advancements]]
