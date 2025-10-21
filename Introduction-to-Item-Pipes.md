@@ -14,6 +14,8 @@ Item Pipes are capable of passing items to any other connected Item Pipe. All It
 
 Different pipes have different behaviour at junctions and dead ends. The default behaviour for most pipes is to distribute items at junctions in a round-robin pattern; this means that an equal number of items will go in each direction. At dead ends, the default behaviour is for an item to be ejected into the world.
 
+Redstone Comparators, when attached to an item pipe, will output a signal strength equivalent to the number of stacks currently traversing the pipe.
+
 Items can only persist in a pipe for up to 20 minutes. This is longer than the 5 minute despawn timer for items on the ground, but still means that items cannot be left in a pipe forever. This is to reduce server lag in the event that a player accidentally introduces a loop in their pipe system.
 
 Item Pipes are block entities, but most are only ticked when they are actively carrying items.
