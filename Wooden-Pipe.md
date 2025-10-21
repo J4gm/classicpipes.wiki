@@ -27,6 +27,8 @@ Items can be passed into a Wooden Pipe from another pipe, such as a [[Copper Pip
 
 At junctions, Wooden Pipes will distribute items in a round-robin pattern; each output direction will receive an equal number of items. At dead ends, Wooden Pipes will dump items onto the ground.
 
+Redstone Comparators attached to a Wooden Pipe will output a signal strength equivalent to the number of stacks currently traversing the pipe.
+
 ## Technical Information
 
 Added in 0.0.1-alpha.
