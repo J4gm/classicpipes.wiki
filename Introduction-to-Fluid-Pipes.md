@@ -12,6 +12,8 @@ Different fluids have different speeds in a pipe; water flows faster than lava.
 
 Unlike Item Pipes, dead ends will not cause fluids to be ejected into the world. Instead, the fluid will flow back the way it came. At junctions, fluid is split evenly between all directions. Also unlike Item Pipes, Fluid Pipes have a maximum capacity of 1000 millibuckets, or 81,000 Fabric droplets, and they can only hold one type of fluid at a time. Fluid Pipes will not accept any more fluid when at capacity.
 
+Redstone Comparators attached to a Fluid Pipe will output a signal strength proportional to the pipe's fill level. For example, an empty Fluid Pipe outputs a comparator signal of 0, while a completely full Fluid Pipe outputs a comparator signal of 15.
+
 Fluids can only persist in a pipe for up to 20 minutes. This is to reduce server lag in the event that a player accidentally introduces a loop in their pipe system.
 
 Fluid Pipes are block entities, but most are only ticked when they are actively carrying fluids.
