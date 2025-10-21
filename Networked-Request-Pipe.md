@@ -50,7 +50,7 @@ A Request Pipe can be used to craft a [[Pipe Slicer]]. A Pipe Slicer can be used
 
 ## Advancements
 
-Requesting an item from a Request Pipe grants the [["Any Requests?|Advancements"]] advancement.
+Requesting an item from a Request Pipe grants the [["Any Requests?"|Advancements]] advancement.
 
 ## Technical Information
 
