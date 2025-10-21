@@ -27,6 +27,8 @@ When a Lapis Pipe is attached to more than one container, it can be right-clicke
 
 The behaviour of Lapis Pipes at dead ends and junctions not involving a container is identical to that of [[Wooden Pipes|Wooden Pipe]].
 
+Redstone Comparators attached to a Lapis Pipe will output a signal strength equivalent to the number of stacks currently traversing the pipe.
+
 ## Technical Information
 
 Added in 0.0.1-alpha.
