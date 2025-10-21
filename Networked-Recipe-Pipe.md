@@ -13,7 +13,7 @@ There are two crafting recipes for Recipe Pipes:
 
 Q = Quartz Block
 T = Tinted Glass
-C = Crafter
+C = Crafter (Crafting Table before 1.21.1)
 
  P │ P │ P
 ───┼───┼───
@@ -22,7 +22,7 @@ C = Crafter
  P │ P │ P
 
 P = Any Networked Pipe
-C = Crafter
+C = Crafter (Crafting Table before 1.21.1)
 ```
 
 Recipe Pipes have a hardness of 0.25. They can be mined quickly by hand, but are faster to mine with a pickaxe.
