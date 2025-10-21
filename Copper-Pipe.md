@@ -27,6 +27,8 @@ At junctions and dead ends, Copper Pipes behave identically to [[Wooden Pipes|Wo
 
 Copper Pipes will not attach to other Copper Pipes (including Advanced Copper Pipes), to make it easier to build one-block-wide tileable systems.
 
+Redstone Comparators attached to a Copper Pipe will output a signal strength equivalent to the number of stacks currently traversing the pipe.
+
 The [[Advanced Copper Pipe]] is a more expensive version of this pipe, capable of extracting whole stacks at a time alongside other functions.
 
 ## Technical Information
