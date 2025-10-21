@@ -34,6 +34,8 @@ If multiple directional filters match the same incoming item, items of that type
 
 Items can be dragged into the filters from the JEI item list if JEI is installed.
 
+Redstone Comparators attached to a Diamond Pipe will output a signal strength equivalent to the number of stacks currently traversing the pipe.
+
 Diamond Pipes cannot eject items from unconnected sides. They also cannot be used to connect [[Networked Pipes|Introduction to Networked Pipes]] together.
 
 Diamond Pipes can be used to craft Tag Labels.
