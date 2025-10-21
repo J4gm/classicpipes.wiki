@@ -43,6 +43,10 @@ The "One at a time" option in the Recipe Pipe GUI controls whether the pipe will
 
 For versions of Classic Pipes available for Minecraft 1.20.1, before the Crafter was added to the game, you will need to use an auto-crafting system from another mod if you want to use the Recipe Pipe for crafting.
 
+## Advancements
+
+There are two [[advancements]] involving the Recipe Pipe. "How Perverse" is awarded for crafting a Recipe Pipe using a Recipe Pipe. "Master of Logistics" is rewarded for using Recipe Pipes to craft an item requiring at least eight unique crafting steps.
+
 ## Technical Information
 
 Added in 0.0.1-alpha.
