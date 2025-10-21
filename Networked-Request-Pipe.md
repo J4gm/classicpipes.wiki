@@ -48,6 +48,10 @@ When a requested item reaches the Request Pipe, it will be sent down an unlinked
 
 A Request Pipe can be used to craft a [[Pipe Slicer]]. A Pipe Slicer can be used on any Networked Pipe to bring up the Request Pipe GUI, even if that Networked Pipe is not a Request Pipe.
 
+## Advancements
+
+Requesting an item from a Request Pipe grants the [["Any Requests?|Advancements"]] advancement.
+
 ## Technical Information
 
 Added in 0.0.1-alpha.
