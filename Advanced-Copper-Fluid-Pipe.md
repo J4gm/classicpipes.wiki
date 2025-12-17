@@ -7,12 +7,12 @@ Advanced Copper Fluid Pipes can be crafted in two ways:
 ```
  C │ C │ C
 ───┼───┼───
- C │ N │ C  -> Advanced Copper Fluid Pipe x8
+ C │ D │ C  -> Advanced Copper Fluid Pipe x8
 ───┼───┼───
  C │ C │ C
 
 C = Copper Fluid Pipe
-N = Netherite Ingot
+D = Diamond (Netherite Ingot before version 1.0.9)
 
  A │ A │ A
 ───┼───┼───
