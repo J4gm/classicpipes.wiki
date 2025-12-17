@@ -1,5 +1,7 @@
 Welcome to **Classic Pipes**! This is an item and fluid transport mod inspired by old versions of Buildcraft and Logistics Pipes, built from scratch to stylistically match up with modern Minecraft. As well as adding basic item and fluid transport pipes, Classic Pipes also introduces a system of networked pipes that can be hooked up to your chests and machines to sort, fetch, and craft items automatically.
 
+To download Classic Pipes, visit [CurseForge](https://www.curseforge.com/minecraft/mc-mods/classic-pipes) or [Modrinth](https://modrinth.com/mod/classic-pipes).
+
 ### Basic item pipes
 
 * [[Introduction to Item Pipes]]
