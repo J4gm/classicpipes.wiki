@@ -9,20 +9,20 @@ Advanced Copper Pipes can be crafted in two ways:
 ───┼───┼───
  C │ G │ C  -> Advanced Copper Pipe x8
 ───┼───┼───
-   │ N │
+   │ D │
 
 C = Copper Ingot
 G = Glass
-N = Netherite Ingot
+D = Diamond (Netherite Ingot before version 1.0.9)
 
  P │ P │ P
 ───┼───┼───
- P │ N │ P  -> Advanced Copper Pipe x8
+ P │ D │ P  -> Advanced Copper Pipe x8
 ───┼───┼───
  P │ P │ P
 
 P = Copper Pipe
-N = Netherite Ingot
+D = Diamond (Netherite Ingot before version 1.0.9)
 ```
 
 Advanced Copper Pipes have a hardness of 0.25. They can be mined quickly by hand, but are faster to mine with a pickaxe.
