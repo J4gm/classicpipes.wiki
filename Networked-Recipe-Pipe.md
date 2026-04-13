@@ -33,7 +33,7 @@ Like all Networked Pipes, Recipe Pipes can be placed at the junctions of a netwo
 
 Right-clicking the Recipe Pipe will open a GUI where the pipe can be programmed with a crafting or processing recipe. When a network receives a request for an item that is not available, it will check to see if any of the network's Recipe Pipes know how to make the item. It will then send the recipe's ingredients to the Recipe Pipe.
 
-The ingredients and result can be set using items from the player's inventory, or they can be dragged in from the JEI item list if JEI is installed. Recipe pipes also support JEI recipe transfer using the plus button (+) while looking at a recipe in JEI. The amount of each item in the programmed recipe can be increased by right-clicking or decreased by left-clicking.
+The ingredients and result can be set using items from the player's inventory, or they can be dragged in from the JEI item list if JEI is installed. Recipe pipes also support JEI recipe transfer using the plus button (+) while looking at a recipe in JEI. The amount of each item in the programmed recipe can be increased by right-clicking or decreased by left-clicking. A [[Tag Label]] can be used in an ingredient slot to tell the Recipe Pipe to request any item matching that tag.
 
 On its own, the Recipe Pipe cannot craft anything. It must be attached to a machine or processing system capable of turning the ingredients into the result, such as a vanilla Crafter. When attached directly to the front of a Crafter, the Recipe Pipe will automatically configure the Crafter's slots and trigger it to craft once all the ingredients have been delivered. Other machines or processing systems will need to be properly set up by the player.
 
@@ -41,7 +41,7 @@ If a Recipe Pipe needs to send different ingredients to different locations (e.g
 
 The "One at a time" option in the Recipe Pipe GUI controls whether the pipe will send ingredients as soon as it receives them, or if it will wait for the previous set of ingredients to be converted into the result. For a general purpose crafting system using vanilla Crafters, it is recommended to leave this option enabled in all your Recipe Pipes. Disabling it is risky; for example, if you disable the option in a pipe attached to a Crafter and then send more than a stack of ingredients, some of the ingredients won't be accepted by the Crafter and the network will get stuck waiting for the results until the request times out. But for situations where you are confident your machines or processing systems won't be overwhelmed by a large request, disabling this option will significantly speed up crafting.
 
-For versions of Classic Pipes available for Minecraft 1.20.1, before the Crafter was added to the game, you will need to use an auto-crafting system from another mod if you want to use the Recipe Pipe for crafting.
+For versions of Classic Pipes available for Minecraft 1.20.1, before the Crafter was added to the game, you will need to use an auto-crafting system from another mod if you want to use the Recipe Pipe for crafting. Recipe Pipes are compatible with Quark's Crafter backport.
 
 ## Advancements
 
