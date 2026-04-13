@@ -1,4 +1,4 @@
-**Copper Fluid Pipes** are a kind of [[Fluid Pipe|Introduction to Fluid Pipes]] for extracting fluids from tanks.
+**Copper Fluid Pipes** are a kind of [[Fluid Pipe|Introduction to Fluid Pipes]] for extracting fluids from tanks. They also come in an inverted variant with opposite redstone behaviour.
 
 ## Obtaining
 
@@ -25,6 +25,29 @@ P = Copper Pipe
 H = Honeycomb
 ```
 
+There are also two recipes for Inverted Copper Fluid Pipes:
+
+```
+
+ P │ P │ P
+───┼───┼───
+ P │ H │ P  -> Inverted Copper Fluid Pipe x8
+───┼───┼───
+ P │ P │ P
+
+P = Inverted Copper Pipe
+H = Honeycomb
+
+ P │ P │ P
+───┼───┼───
+ P │ R │ P  -> Inverted Copper Fluid Pipe x8
+───┼───┼───
+ P │ P │ P
+
+P = Copper Fluid Pipe
+R = Redstone Torch
+```
+
 Copper Fluid Pipes have a hardness of 0.25. They can be mined quickly by hand, but are faster to mine with a pickaxe.
 
 ## Usage
@@ -44,6 +67,7 @@ Added in 0.0.7-alpha.
 Block ID:
 
 * classicpipes:copper_fluid_pipe
+* classicpipes:inverted_copper_fluid_pipe
 
 Item tags:
 
