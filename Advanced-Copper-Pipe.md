@@ -1,4 +1,4 @@
-**Advanced Copper Pipes** are a more powerful version of the regular [[Copper Pipe]], with an item filter and the ability to extract up to a stack at a time.
+**Advanced Copper Pipes** are a more powerful version of the regular [[Copper Pipe]], with an item filter and the ability to extract up to a stack at a time. They also come in an inverted variant with opposite redstone behaviour.
 
 ## Obtaining
 
@@ -25,6 +25,30 @@ P = Copper Pipe
 D = Diamond (Netherite Ingot before version 1.0.9)
 ```
 
+There are also two recipes for Inverted Advanced Copper Pipes:
+
+```
+
+ P │ P │ P
+───┼───┼───
+ P │ D │ P  -> Inverted Advanced Copper Pipe x8
+───┼───┼───
+ P │ P │ P
+
+P = Inverted Copper Pipe
+D = Diamond
+
+
+ P │ P │ P
+───┼───┼───
+ P │ R │ P  -> Inverted Advanced Copper Pipe x8
+───┼───┼───
+ P │ P │ P
+
+P = Advanced Copper Pipe
+R = Redstone Torch
+```
+
 Advanced Copper Pipes have a hardness of 0.25. They can be mined quickly by hand, but are faster to mine with a pickaxe.
 
 ## Usage
@@ -48,6 +72,7 @@ Added in 0.0.7-alpha.
 Block ID:
 
 * classicpipes:advanced_copper_pipe
+* classicpipes:inverted_advanced_copper_pipe
 
 Item tags:
 
