@@ -1,4 +1,4 @@
-**Advanced Copper Fluid Pipes** are a more powerful version of the regular [[Copper Fluid Pipe]], with a filter and a larger extraction rate.
+**Advanced Copper Fluid Pipes** are a more powerful version of the regular [[Copper Fluid Pipe]], with a filter and a larger extraction rate. They also come in an inverted variant with opposite redstone behaviour.
 
 ## Obtaining
 
@@ -24,6 +24,39 @@ A = Advanced Copper Pipe
 H = Honeycomb
 ```
 
+There are three recipes for Inverted Advanced Copper Fluid Pipes:
+
+```
+ P │ P │ P
+───┼───┼───
+ P │ H │ P  -> Inverted Advanced Copper Fluid Pipe x8
+───┼───┼───
+ P │ P │ P
+
+P = Inverted Advanced Copper Pipe
+H = Honeycomb
+
+
+ P │ P │ P
+───┼───┼───
+ P │ D │ P  -> Inverted Advanced Copper Fluid Pipe x8
+───┼───┼───
+ P │ P │ P
+
+P = Inverted Copper Fluid Pipe
+D = Diamond
+
+
+ P │ P │ P
+───┼───┼───
+ P │ R │ P  -> Inverted Advanced Copper Fluid Pipe x8
+───┼───┼───
+ P │ P │ P
+
+P = Advanced Copper Fluid Pipe
+R = Redstone Torch
+```
+
 Advanced Copper Fluid Pipes have a hardness of 0.25. They can be mined quickly by hand, but are faster to mine with a pickaxe.
 
 ## Usage
@@ -43,6 +76,7 @@ Added in 0.0.7-alpha.
 Block ID:
 
 * classicpipes:advanced_copper_fluid_pipe
+* classicpipes:inverted_advanced_copper_fluid_pipe
 
 Item tags:
 
