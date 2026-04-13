@@ -1,4 +1,4 @@
-**Copper Pipes** are a kind of [[Item Pipe|Introduction to Item Pipes]] for extracting items from containers.
+**Copper Pipes** are a kind of [[Item Pipe|Introduction to Item Pipes]] for extracting items from containers. They also come in an inverted variant with opposite redstone behaviour.
 
 ## Obtaining
 
@@ -13,6 +13,29 @@ The crafting recipe for Copper Pipes is:
 
 C = Copper Ingot
 G = Glass
+```
+
+There are two recipes for Inverted Copper Pipes:
+
+```
+   │   │
+───┼───┼───
+ C │ G │ C  -> Inverted Copper Pipe x8
+───┼───┼───
+   │ R │
+
+C = Copper Ingot
+G = Glass
+R = Redstone Torch
+
+ P │ P │ P
+───┼───┼───
+ P │ R │ P  -> Inverted Copper Pipe x8
+───┼───┼───
+ P │ P │ P
+
+P = Copper Pipe
+R = Redstone Torch
 ```
 
 Copper Pipes have a hardness of 0.25. They can be mined quickly by hand, but are faster to mine with a pickaxe.
@@ -38,6 +61,7 @@ Added in 0.0.1-alpha.
 Block ID:
 
 * classicpipes:copper_pipe
+* classicpipes:inverted_copper_pipe
 
 Item tags:
 
